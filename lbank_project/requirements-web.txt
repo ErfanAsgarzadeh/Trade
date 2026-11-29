@@ -3,7 +3,7 @@
 ccxt==4.5.85
 fastapi==0.162.5
 uvicorn==0.54.0
-pydantic==2.13.5
+pydantic==2.14.4
 cryptography==50.0.2
 psycopg[binary]==3.3.8
 psycopg-pool==3.3.3
